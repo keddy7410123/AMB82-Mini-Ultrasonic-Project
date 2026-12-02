@@ -42,4 +42,3 @@ constexpr int ECHO_PIN = 4;
 每次更新依序測距及擷取畫面，因此快速移動的物體可能造成短暫的時間差。單顆 HC-SR04 一次只提供一筆回波距離。如果框外的物體或背景進入超音波感測範圍，讀值可能來自它。示範時先清開周圍，畫面中央一次放一個能反射超音波的物體。框用於引導位置，固定尺寸不會跟著物體改變。
 
 如果連不上網頁，先確認序列監控已印出 IP 且兩台裝置可以在區網互通。如果頁面載入後一直重試，檢查攝影機排線、板型與 Camera Options。取像流程使用 AmebaPro2 的官方 JPEG snapshot API。[Realtek JPEG over HTTP 範例](https://ameba-doc-arduino-sdk.readthedocs-hosted.com/en/latest/ameba_pro2/amb82-mini/Example_Guides/Multimedia/CaptureJPEG/Capture%20JPEG%20display%20over%20HTTP.html)
-# AMB82-Mini-Ultrasonic-Project
